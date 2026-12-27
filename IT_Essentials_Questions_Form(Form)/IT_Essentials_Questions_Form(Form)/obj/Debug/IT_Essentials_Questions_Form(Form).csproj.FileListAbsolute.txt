@@ -1,0 +1,14 @@
+C:\Users\mikep\OneDrive\Desktop\code\forms\IT_Essentials_Questions_Form(Form)\IT_Essentials_Questions_Form(Form)\bin\Debug\IT_Essentials_Questions_Form(Form).exe.config
+C:\Users\mikep\OneDrive\Desktop\code\forms\IT_Essentials_Questions_Form(Form)\IT_Essentials_Questions_Form(Form)\bin\Debug\IT_Essentials_Questions_Form(Form).exe
+C:\Users\mikep\OneDrive\Desktop\code\forms\IT_Essentials_Questions_Form(Form)\IT_Essentials_Questions_Form(Form)\bin\Debug\IT_Essentials_Questions_Form(Form).pdb
+C:\Users\mikep\OneDrive\Desktop\code\forms\IT_Essentials_Questions_Form(Form)\IT_Essentials_Questions_Form(Form)\obj\Debug\IT_Essentials_Questions_Form(Form).csproj.AssemblyReference.cache
+C:\Users\mikep\OneDrive\Desktop\code\forms\IT_Essentials_Questions_Form(Form)\IT_Essentials_Questions_Form(Form)\obj\Debug\IT_Essentials_Questions_Form_Form_.Properties.Resources.resources
+C:\Users\mikep\OneDrive\Desktop\code\forms\IT_Essentials_Questions_Form(Form)\IT_Essentials_Questions_Form(Form)\obj\Debug\IT_Essentials_Questions_Form(Form).csproj.GenerateResource.cache
+C:\Users\mikep\OneDrive\Desktop\code\forms\IT_Essentials_Questions_Form(Form)\IT_Essentials_Questions_Form(Form)\obj\Debug\IT_Essentials_Questions_Form(Form).csproj.CoreCompileInputs.cache
+C:\Users\mikep\OneDrive\Desktop\code\forms\IT_Essentials_Questions_Form(Form)\IT_Essentials_Questions_Form(Form)\obj\Debug\IT_Essentials_Questions_Form(Form).exe
+C:\Users\mikep\OneDrive\Desktop\code\forms\IT_Essentials_Questions_Form(Form)\IT_Essentials_Questions_Form(Form)\obj\Debug\IT_Essentials_Questions_Form(Form).pdb
+C:\Users\mikep\OneDrive\Desktop\code\forms\IT_Essentials_Questions_Form(Form)\IT_Essentials_Questions_Form(Form)\obj\Debug\IT_Essentials_Questions_Form(Form).exe.config
+C:\Users\mikep\OneDrive\Desktop\code\forms\IT_Essentials_Questions_Form(Form)\IT_Essentials_Questions_Form(Form)\obj\Debug\IT_Essentials_Questions_Form_Form_.FrmImage.resources
+C:\Users\mikep\OneDrive\Desktop\code\forms\IT_Essentials_Questions_Form(Form)\IT_Essentials_Questions_Form(Form)\obj\Debug\IT_Essentials_Questions_Form_Form_.FrmPictureQuestion.resources
+C:\Users\mikep\OneDrive\Desktop\code\forms\IT_Essentials_Questions_Form(Form)\IT_Essentials_Questions_Form(Form)\obj\Debug\IT_Essentials_Questions_Form_Form_.FrmSimpleQuestion.resources
+C:\Users\mikep\OneDrive\Desktop\code\forms\IT_Essentials_Questions_Form(Form)\IT_Essentials_Questions_Form(Form)\obj\Debug\IT_Essentials_Questions_Form_Form_.QuestionWindow.resources
