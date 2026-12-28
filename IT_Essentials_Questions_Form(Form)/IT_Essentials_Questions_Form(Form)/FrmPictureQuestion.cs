@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Drawing;
 using System.Drawing.Drawing2D;
@@ -194,6 +194,19 @@ namespace IT_Essentials_Questions_Form_Form_
             LblExplanation.Text = explanationText;
 
             this.Controls.Add(pnlExplanation);
+            // 5. Create and populate flowAnswers in the middle column (42% width)
+            FlowLayoutPanel flowAnswers = new FlowLayoutPanel
+            {
+                Name = "flowAnswers",
+                Left = answersLeft,
+                Top = rowTop,
+                Width = answersColumnWidth,
+                Height = maxContentHeight,
+                AutoScroll = true,
+                WrapContents = false,
+                FlowDirection = FlowDirection.TopDown
+            };
+            this.Controls.Add(flowAnswers);
 
             string[,] answersArray = Question.Answers_RightAnswers;
             if (answersArray == null) return;
@@ -288,6 +301,7 @@ namespace IT_Essentials_Questions_Form_Form_
                         LinearGradientMode.Horizontal))
                     using (Pen borderPen = new Pen(borderColor, 2f))
                     {
+                        pe.Graphics.Clear(flowAnswers.BackColor);
                         pe.Graphics.FillPath(brush, path);
                         pe.Graphics.DrawPath(borderPen, path);
                     }
@@ -315,7 +329,12 @@ namespace IT_Essentials_Questions_Form_Form_
                         TextFormatFlags.WordBreak | TextFormatFlags.VerticalCenter);
                 };
 
+                flowAnswers.Controls.Add(chk);
             }
+
+            BtnFinish.BringToFront();
+            BtnFinish.Click -= BtnFinish_Click_1;
+            BtnFinish.Click += BtnFinish_Click_1;
         }
 
         private GraphicsPath GetRoundedRectPath(Rectangle rect, int radius)
@@ -364,11 +383,33 @@ namespace IT_Essentials_Questions_Form_Form_
             th.SetApartmentState(ApartmentState.STA);
             th.Start();
         }
+
         private void BtnFinish_Click_1(object sender, EventArgs e)
         {
             if (!_isGraded)
             {
-                
+                Control flow = this.Controls["flowAnswers"];
+                if (flow != null)
+                {
+                    foreach (Control ctrl in flow.Controls)
+                    {
+                        if (ctrl is CheckBox chk && chk.Tag is AnswerTag tag)
+                        {
+                            if (tag.IsCorrect)
+                            {
+                                tag.VisualState = "Correct";
+                            }
+                            else if (chk.Checked)
+                            {
+                                tag.VisualState = "Wrong";
+                            }
+
+                            chk.Enabled = false;
+                            chk.Invalidate();
+                        }
+                    }
+                }
+
                 Control pnlExp = this.Controls["pnlExplanation"];
                 if (pnlExp != null)
                 {
